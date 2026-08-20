@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container">
+      <header class="game-header">
+        <h1 class="game-title">BOSS BATTLE</h1>
+        <div class="turn-banner">Sani navbating</div>
+      </header>
+
+      <main class="battle">
+        <!-- hero -->
+        <div class="character-card hero-card">
+          <div class="floating-text-container">+12</div>
+          <div class="avatar-wrapper">
+            <div class="avatar hero-avatar">🦹🏿‍♀️</div>
+          </div>
+          <h2 class="character-name hero-name">HERO</h2>
+
+          <div class="hp-container">
+            <div class="hp-lavel-row">
+              <span class="hp-title">HP</span>
+              <span class="hp-text"> 100 / 100 HP</span>
+            </div>
+            <div class="hp-bar-bg">
+              <div class="hp-bar-fill hero-fill" style="width: 100%"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- vs -->
+        <div class="vs-badge">VS</div>
+
+        <!-- BOSS -->
+        <div class="character-card boss-card">
+          <div class="floating-text-container"></div>
+          <div class="avatar-wrapper">
+            <div class="avatar boss-avatar">😈</div>
+          </div>
+
+          <h2 class="character-name boss-name">BOSS</h2>
+
+          <div class="hp-container">
+            <div class="hp-lavel-row">
+              <span class="hp-title">HP</span>
+              <span class="hp-text"> 150 / 150 HP</span>
+            </div>
+            <div class="hp-bar-bg">
+              <div class="hp-bar-fill boss-fill" style="width: 100%"></div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <section class="action-panel">
+        <button class="btn btn-attack">
+          <span class="btn-icon">🗡️</span>
+          <span class="btn-text">Attack</span>
+          <span class="btn-subtext">10-20 DMG</span>
+        </button>
+
+        <button class="btn btn-heal">
+          <span class="btn-icon">💚</span>
+          <span class="btn-text">Heal</span>
+          <span class="btn-subtext">+10-15 HP</span>
+        </button>
+
+        <button class="btn btn-power">
+          <span class="btn-icon">💥</span>
+          <span class="btn-text">Power Attack</span>
+          <span class="btn-subtext">20-35 DMG (1x)</span>
+        </button>
+      </section>
+
+      <section class="log-section">
+        <h3 class="log-title">Battle log</h3>
+        <div class="log-box">
+          <ul class="log-list"></ul>
+        </div>
+      </section>
+
+      <div class="modal-overlay hidden">
+        <div class="modal-card">
+          <div class="modal-icon">🏆</div>
+          <h2 class="modal-title">VICTORY!</h2>
+          <p class="modal-message">You are winner</p>
+          <button class="btn btn-restart">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
